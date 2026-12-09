@@ -26,7 +26,7 @@ Writed with native Typescript code and no dependencies are used.
 ```
 ...
 
-import { Cq } from "@cimo/queue/dist/src/Main";
+import { Cq } from "@cimo/queue/dist/src/Main.js";
 
 ...
 
